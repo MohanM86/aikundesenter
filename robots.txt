@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://aikundesenter.no/sitemap.xml
+Crawl-delay: 1
+User-agent: GPTBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: anthropic-ai
+Allow: /
